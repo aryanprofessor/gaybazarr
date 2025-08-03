@@ -1,0 +1,55 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>G.A.Y. - Get A Yaari 😂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body ><audio id="bg-music" autoplay loop>
+  <source src="rickroll.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+  <audio autoplay loop id="bg-music" volume="0.2">
+    <source src="rickroll.mp3" type="audio/mp3">
+  </audio>
+
+  <button onclick="toggleMusic()" class="mute-btn">🔊</button>
+
+  <div class="container">
+    <h1 class="title">Welcome to G.A.Y. 😂</h1>
+
+    <div class="card prince">
+      <img src="https://i.imgur.com/qB2XgzC.png" alt="Prince">
+      <h2>Prince</h2>
+      <p>The <strong>Modern Gay</strong> — Stylish, Shiny, & Trendy. TikTok reels ke legend. Jahan jaye, glow karta hai ✨</p>
+    </div>
+
+    <div class="card dev">
+      <img src="https://i.imgur.com/nwZ5Ewc.png" alt="Dev">
+      <h2>Dev</h2>
+      <p>The <strong>Abnormal Gay</strong> — Kaun kya soche? Bas Dev apni duniya mein rehke sabko confuse karta hai 🌀</p>
+    </div>
+
+    <div class="card satyam">
+      <img src="https://i.imgur.com/Y70rPqZ.png" alt="Satyam">
+      <h2>Satyam</h2>
+      <p>The <strong>Silent Killer</strong> — Kam bolta hai, par presence se sab hil jate hain. Power gay energy 🏳️‍🌈⚡</p>
+    </div>
+
+    <footer>
+      <p>Made with 💖 by Aryan aka Mumma — Developer, Designer, and Dhamaka 🤘</p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleMusic() {
+      const music = document.getElementById("bg-music");
+      music.muted = !music.muted;
+      document.querySelector('.mute-btn').textContent = music.muted ? "🔇" : "🔊";
+    }
+  </script>
+</body>
+
+</html>
